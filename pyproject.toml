@@ -1,7 +1,7 @@
 [project]
 name = "backend"
 version = "0.1.0"
-description = "AI-powered agent that automatically researches historical figures and creates structured biographical timelines from web sources"
+description = "AI-powered research workflow that discovers company events from web sources and builds structured timelines"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
